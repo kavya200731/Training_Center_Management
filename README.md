@@ -1,1 +1,5 @@
+<img width="1282" height="865" alt="Screenshot 2026-12-05 122529" src="https://github.com/user-attachments/assets/f2fcba59-fac7-4be1-b709-c2b0d08c06cd" />
+<img width="1092" height="650" alt="Screenshot 2026-12-05 121746" src="https://github.com/user-attachments/assets/66da38fa-f3b8-40b1-ac10-9ea04ada7040" />
+<img width="902" height="668" alt="Screenshot 2026-12-05 121935" src="https://github.com/user-attachments/assets/02b4410b-0396-498a-9025-9bc4c2b88dd8" />
+<img width="568" height="335" alt="Screenshot 2026-12-05 121949" src="https://github.com/user-attachments/assets/035fc6c2-ce67-4c77-87cd-93889959e6cc" />
 # Training_Center_Management
